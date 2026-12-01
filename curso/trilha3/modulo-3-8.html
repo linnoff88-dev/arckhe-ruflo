@@ -58,7 +58,35 @@
     html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
     html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
-  </style>
+  
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -226,14 +254,14 @@ curl -X POST "https://api.pinata.cloud/pinning/pinJSONToIPFS" \
         <pre class="bg-dark-900 rounded-lg p-3 text-purple-400 text-sm overflow-x-auto"><code>version: '3.9'
 services:
   ruflo-daemon:
-    image: ruflo/daemon:3.6.10
+    image: arckhe-ruflo/daemon:3.6.10
     env_file: .env
     volumes:
       - ./data:/app/data
     networks: [internal]
 
   ruflo-mcp:
-    image: ruflo/mcp:3.6.10
+    image: arckhe-ruflo/mcp:3.6.10
     env_file: .env
     ports: ["3000:3000"]
     depends_on: [ruflo-daemon]
