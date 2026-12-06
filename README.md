@@ -30,7 +30,7 @@ python3 -m http.server 8000
 1. Vá em **Settings** → **Pages**
 2. Em **Source**, selecione **Deploy from a branch**
 3. Escolha branch **main** e pasta **/ (root)**
-4. Salve. O site fica disponível em `https://linnoff88-dev.github.io/arckhe-ruflo/` em ~1 minuto.
+4. Salve. O site fica disponível em `https://linnoff88-dev.github.io/arckhe-ruflo/ em ~1 minuto.
 
 ## Conteúdo
 
@@ -63,7 +63,7 @@ python3 -m http.server 8000
 
 ## Sobre
 
-- **Formato:** [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ruflo)
+- **Formato:** [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ruflo/)
 - **Licença:** MIT
 - **Tema:** Dark mode default + light mode toggle
 - **Stack:** HTML + Tailwind CSS (CDN) + JavaScript vanilla — sem build step
@@ -71,4 +71,4 @@ python3 -m http.server 8000
 ## Créditos
 
 - Projeto Ruflo: [github.com/ruvnet/claude-flow](https://github.com/ruvnet/claude-flow)
-- Formato e curso: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ruflo)
+- Formato e curso: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ruflo/)
